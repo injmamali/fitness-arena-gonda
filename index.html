@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fitness Arena | Premium Gym &amp; Training Studio — Gonda</title>
+  <meta name="description" content="Fitness Arena in Forvish Ganj, Pant Nagar, Gonda — Hygienic, spacious gym with state-of-the-art strength, cardio, functional training & certified trainer guidance." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Sticky Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="Fitness Arena Home">
+        <span class="brand-mark">FA</span>
+        <span class="brand-text">FITNESS <span class="accent">ARENA</span></span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle Menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">Why Us</a>
+        <a href="#programs">Programs &amp; Plans</a>
+        <a href="#showcase">Facility</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#booking">Join / Enquiry</a>
+        <a href="#contact">Contact</a>
+        <a href="#booking" class="btn btn-primary btn-sm nav-cta">Book Free Trial</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <img src="hero-gym.png" alt="Fitness Arena Luxury Dark Gym Interior" />
+      <div class="hero-overlay"></div>
+    </div>
+
+    <div class="container hero-content">
+      <div class="hero-badge">
+        <span class="pulse-dot"></span>
+        <span>FORVISH GANJ, PANT NAGAR, GONDA &bull; RATED 4.7&#9733; ON GOOGLE</span>
+      </div>
+      <h1>FORGE YOUR <span class="accent">STRONGEST</span> SELF IN GONDA</h1>
+      <p class="hero-subtitle">
+        Spacious, spotlessly hygienic &amp; fully equipped fitness studio. Whether you are a complete beginner or an experienced lifter, train with supportive coaches, zero crowd bottlenecks, and pocket-friendly plans.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#booking" class="btn btn-primary btn-lg">Book Free Trial Session</a>
+        <a href="#programs" class="btn btn-outline btn-lg">Explore Training &amp; Plans</a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-num">4.7<span class="accent">&#9733;</span></span>
+          <span class="stat-label">Google Rating (35+ Reviews)</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num">12 <span class="accent">HRS</span></span>
+          <span class="stat-label">Morning 5–11 AM &bull; Evening 4–10 PM</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num">100<span class="accent">%</span></span>
+          <span class="stat-label">Sanitized &amp; Beginner Friendly</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Highlights / Why Choose Us -->
+  <section class="section highlights" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">THE FITNESS ARENA STANDARD</span>
+        <h2>BUILT FOR <span class="accent">RESULTS</span> &amp; HYGIENE</h2>
+        <p>Everything members love most about training at Fitness Arena in Pant Nagar, Gonda.</p>
+      </div>
+
+      <div class="highlights-grid">
+        <div class="highlight-card">
+          <div class="highlight-icon">&#9889;</div>
+          <h3>Zero Peak-Hour Waiting</h3>
+          <p>Plentiful, well-maintained racks, benches, and machines across dedicated zones so your workout flows uninterrupted.</p>
+        </div>
+        <div class="highlight-card">
+          <div class="highlight-icon">&#10024;</div>
+          <h3>Spotless Hygiene &amp; Sanitizing</h3>
+          <p>Recognized as one of Gonda's cleanest gyms with dedicated sanitizing stations, clean restrooms, and fresh equipment care.</p>
+        </div>
+        <div class="highlight-card">
+          <div class="highlight-icon">&#128170;</div>
+          <h3>Supportive Trainer &amp; Owner</h3>
+          <p>Hands-on form correction, beginner onboarding, and an encouraging environment led by a kind, attentive team.</p>
+        </div>
+        <div class="highlight-card">
+          <div class="highlight-icon">&#128179;</div>
+          <h3>Moderate Fees &amp; UPI Ready</h3>
+          <p>Transparent, budget-friendly membership fees with easy Google Pay / UPI payments and zero hidden charges.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Filterable Services & Membership Packages -->
+  <section class="section programs" id="programs">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">TRAINING &amp; MEMBERSHIPS</span>
+        <h2>PROGRAMS &amp; <span class="accent">PACKAGES</span></h2>
+        <p>Filter by training discipline or membership tier to pick what fits your fitness goal.</p>
+      </div>
+
+      <div class="filter-bar" role="tablist" aria-label="Filter Programs and Packages">
+        <button class="filter-btn active" data-filter="all">All Offerings</button>
+        <button class="filter-btn" data-filter="training">Training Zones</button>
+        <button class="filter-btn" data-filter="coaching">Coaching &amp; Beginner</button>
+        <button class="filter-btn" data-filter="membership">Membership Plans</button>
+      </div>
+
+      <div class="cards-grid" id="cardsGrid">
+        <!-- Training Zone 1 -->
+        <article class="program-card" data-category="training">
+          <div class="card-top">
+            <span class="card-badge">STRENGTH ZONE</span>
+            <span class="card-meta">Dedicated Floor</span>
+          </div>
+          <h3>Weightlifting &amp; Hypertrophy</h3>
+          <p>Heavy-duty squat racks, Olympic barbells, calibrated plates, full dumbbell racks, and plate-loaded machines for serious muscle growth.</p>
+          <ul class="card-features">
+            <li>Dedicated free-weight &amp; rack stations</li>
+            <li>Multiple benches to eliminate waiting</li>
+            <li>Progressive overload guidance</li>
+          </ul>
+          <button class="btn btn-outline btn-block select-program-btn" data-program="Weightlifting &amp; Hypertrophy Training">Enquire on WhatsApp</button>
+        </article>
+
+        <!-- Training Zone 2 -->
+        <article class="program-card" data-category="training">
+          <div class="card-top">
+            <span class="card-badge">CARDIO ZONE</span>
+            <span class="card-meta">Endurance &amp; Fat Loss</span>
+          </div>
+          <h3>Commercial Cardio Studio</h3>
+          <p>High-performance treadmills, cross-trainers, and endurance stations designed for heart health, stamina, and effective calorie burn.</p>
+          <ul class="card-features">
+            <li>Modern commercial cardio machines</li>
+            <li>Fat-loss &amp; stamina conditioning routines</li>
+            <li>Sanitized before &amp; after every session</li>
+          </ul>
+          <button class="btn btn-outline btn-block select-program-btn" data-program="Cardio &amp; Fat Loss Training">Enquire on WhatsApp</button>
+        </article>
+
+        <!-- Training Zone 3 -->
+        <article class="program-card" data-category="training">
+          <div class="card-top">
+            <span class="card-badge">ATHLETIC ZONE</span>
+            <span class="card-meta">Mobility &amp; Core</span>
+          </div>
+          <h3>Functional &amp; Core Conditioning</h3>
+          <p>Open functional training area built for agility, core stability, bodyweight circuits, kettlebell flows, and athletic performance.</p>
+          <ul class="card-features">
+            <li>Spacious floor for dynamic movement</li>
+            <li>HIIT, core &amp; mobility workouts</li>
+            <li>Ideal for sports conditioning</li>
+          </ul>
+          <button class="btn btn-outline btn-block select-program-btn" data-program="Functional &amp; Core Conditioning">Enquire on WhatsApp</button>
+        </article>
+
+        <!-- Coaching 1 -->
+        <article class="program-card" data-category="coaching">
+          <div class="card-top">
+            <span class="card-badge badge-red">BEGINNER FRIENDLY</span>
+            <span class="card-meta">Step-by-Step</span>
+          </div>
+          <h3>Beginner Foundation Program</h3>
+          <p>New to the gym? Get proper machine orientation, posture &amp; form coaching, and a structured starter routine in a welcoming atmosphere.</p>
+          <ul class="card-features">
+            <li>1-on-1 machine &amp; safety walkthrough</li>
+            <li>Injury-free form correction</li>
+            <li>Supportive, ego-free gym culture</li>
+          </ul>
+          <button class="btn btn-outline btn-block select-program-btn" data-program="Beginner Foundation Program">Start as a Beginner</button>
+        </article>
+
+        <!-- Coaching 2 -->
+        <article class="program-card" data-category="coaching">
+          <div class="card-top">
+            <span class="card-badge badge-red">1-ON-1 FOCUS</span>
+            <span class="card-meta">Custom Plan</span>
+          </div>
+          <h3>Personal Trainer Guidance</h3>
+          <p>Dedicated trainer support tailored to fat loss, muscle gain, or body recomposition with workout tracking and accountability.</p>
+          <ul class="card-features">
+            <li>Customized weekly workout split</li>
+            <li>Basic nutrition &amp; lifestyle tips</li>
+            <li>Flexible morning or evening slots</li>
+          </ul>
+          <button class="btn btn-outline btn-block select-program-btn" data-program="Personal Trainer Guidance">Ask Trainer Availability</button>
+        </article>
+
+        <!-- Membership 1 -->
+        <article class="program-card featured-card" data-category="membership">
+          <div class="card-top">
+            <span class="card-badge badge-red">MOST POPULAR</span>
+            <span class="card-meta">Moderate Fees</span>
+          </div>
+          <h3>Monthly / Quarterly Gym Pass</h3>
+          <p>Full access to Strength, Cardio, and Functional zones during both morning (5–11 AM) and evening (4–10 PM) sessions at moderate Gonda rates.</p>
+          <ul class="card-features">
+            <li>Unlimited access Mon–Sat (Morning &amp; Evening)</li>
+            <li>General floor trainer guidance included</li>
+            <li>Easy payment via Google Pay / UPI / Cash</li>
+          </ul>
+          <button class="btn btn-primary btn-block select-program-btn" data-program="Monthly / Quarterly Membership Fee Details">Get Latest Fee Quote</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process / Quality Showcase Section -->
+  <section class="section showcase" id="showcase">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">INSIDE FITNESS ARENA</span>
+        <h2>STUDIO <span class="accent">QUALITY</span> &amp; WORKFLOW</h2>
+        <p>Take a closer look at our dedicated training zones and member-first training experience.</p>
+      </div>
+
+      <div class="showcase-grid">
+        <div class="showcase-card">
+          <div class="showcase-img-wrap">
+            <img src="showcase-weights.png" alt="Heavy Knurled Dumbbells and Weight Plates at Fitness Arena" />
+            <span class="step-tag">01 / PRO GEAR</span>
+          </div>
+          <div class="showcase-body">
+            <h3>Precision Free Weights</h3>
+            <p>High-grip knurled dumbbells, balanced plates, and organized racks maintained daily for safe, progressive lifting.</p>
+          </div>
+        </div>
+
+        <div class="showcase-card">
+          <div class="showcase-img-wrap">
+            <img src="showcase-strength.png" alt="Dedicated Squat Rack and Strength Training Zone" />
+            <span class="step-tag">02 / STRENGTH ZONE</span>
+          </div>
+          <div class="showcase-body">
+            <h3>Dedicated Lifting Racks</h3>
+            <p>Commercial power racks and lifting platforms spaced generously so you never feel crowded even at 6 AM or 7 PM.</p>
+          </div>
+        </div>
+
+        <div class="showcase-card">
+          <div class="showcase-img-wrap">
+            <img src="showcase-cardio.png" alt="Cardio and Functional Turf Zone at Fitness Arena" />
+            <span class="step-tag">03 / CARDIO &amp; TURF</span>
+          </div>
+          <div class="showcase-body">
+            <h3>Cardio &amp; Functional Flow</h3>
+            <p>Smooth commercial treadmills paired with functional conditioning space and sanitizing stations right within reach.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Verified Member Reviews -->
+  <section class="section reviews" id="reviews">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">4.7 &#9733; GOOGLE RATING (35+ REVIEWS)</span>
+        <h2>WHAT GONDA <span class="accent">MEMBERS</span> SAY</h2>
+      </div>
+
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="review-quote">"One of the most hygienic and spacious gyms in Gonda. The owner is so kind, helpful, and supportive, and the fees of the gym are very moderate. Everybody should visit once!"</p>
+          <div class="reviewer">
+            <span class="reviewer-avatar">M</span>
+            <div>
+              <strong>Verified Google Reviewer</strong>
+              <span>Local Member &bull; Gonda</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="review-quote">"Exceptionally well-maintained from pristine facilities to high-quality equipment. Spotlessly clean with sanitizing stations, and plentiful machines mean minimal waiting even during peak hours."</p>
+          <div class="reviewer">
+            <span class="reviewer-avatar">R</span>
+            <div>
+              <strong>Verified Google Reviewer</strong>
+              <span>Strength &amp; Cardio Member</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="review-quote">"Best experience with the trainer! Great facility and honestly the best place for beginners starting their fitness journey in Gonda."</p>
+          <div class="reviewer">
+            <span class="reviewer-avatar">A</span>
+            <div>
+              <strong>Verified Google Reviewer</strong>
+              <span>Beginner Transformation</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Booking / Enquiry Form -> WhatsApp + Copy -->
+  <section class="section booking" id="booking">
+    <div class="container booking-layout">
+      <div class="booking-info">
+        <span class="section-tag">INSTANT WHATSAPP ENQUIRY</span>
+        <h2>BOOK YOUR <span class="accent">TRIAL</span> OR ASK FEES</h2>
+        <p>Fill in your preferences below. We will automatically build a clean, pre-filled WhatsApp message to send directly to <strong>Fitness Arena (+91 63921 61422)</strong>.</p>
+
+        <div class="schedule-box">
+          <h4>Gym Timings (Mon – Sat)</h4>
+          <div class="timing-row">
+            <span>Morning Batch</span>
+            <strong>5:00 AM – 11:00 AM</strong>
+          </div>
+          <div class="timing-row">
+            <span>Evening Batch</span>
+            <strong>4:00 PM – 10:00 PM</strong>
+          </div>
+          <div class="timing-row closed">
+            <span>Sunday</span>
+            <strong>Closed (Rest &amp; Deep Sanitization)</strong>
+          </div>
+        </div>
+
+        <div class="amenities-pills">
+          <span>&#10003; Restroom Available</span>
+          <span>&#10003; Google Pay / UPI Accepted</span>
+          <span>&#10003; Direct WhatsApp Support</span>
+        </div>
+      </div>
+
+      <form class="booking-form" id="enquiryForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="userName">Your Full Name *</label>
+            <input type="text" id="userName" name="userName" placeholder="e.g., Rahul Verma" required />
+          </div>
+          <div class="form-group">
+            <label for="userPhone">Mobile / WhatsApp Number *</label>
+            <input type="tel" id="userPhone" name="userPhone" placeholder="e.g., 9876543210" required />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="programSelect">Program / Package *</label>
+            <select id="programSelect" name="programSelect">
+              <option value="Free Trial Workout Visit">Free Trial Workout Visit</option>
+              <option value="Monthly / Quarterly Membership Fee Details">Monthly / Quarterly Membership Fee Details</option>
+              <option value="Weightlifting &amp; Hypertrophy Training">Weightlifting &amp; Hypertrophy Training</option>
+              <option value="Cardio &amp; Fat Loss Training">Cardio &amp; Fat Loss Training</option>
+              <option value="Functional &amp; Core Conditioning">Functional &amp; Core Conditioning</option>
+              <option value="Beginner Foundation Program">Beginner Foundation Program</option>
+              <option value="Personal Trainer Guidance">Personal Trainer Guidance</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="preferredShift">Preferred Shift *</label>
+            <select id="preferredShift" name="preferredShift">
+              <option value="Morning Shift (5:00 AM - 11:00 AM)">Morning Shift (5:00 AM – 11:00 AM)</option>
+              <option value="Evening Shift (4:00 PM - 10:00 PM)">Evening Shift (4:00 PM – 10:00 PM)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="fitnessGoal">Fitness Goal / Note (Optional)</label>
+          <textarea id="fitnessGoal" name="fitnessGoal" rows="3" placeholder="e.g., Weight loss, muscle gain, beginner guidance, or asking 3-month fee..."></textarea>
+        </div>
+
+        <div class="preview-box">
+          <div class="preview-header">
+            <span>Live WhatsApp Message Preview</span>
+            <button type="button" class="copy-btn" id="copyMsgBtn">Copy Message</button>
+          </div>
+          <pre id="messagePreview"></pre>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary btn-lg btn-block">Send via WhatsApp Now &#8594;</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Direct Contact Hub -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">VISIT OR CONNECT</span>
+        <h2>DIRECT <span class="accent">CONTACT</span> HUB</h2>
+        <p>Forvish Ganj, Pant Nagar, Gonda, Uttar Pradesh 271001</p>
+      </div>
+
+      <div class="contact-grid">
+        <a href="https://wa.me/916392161422?text=Hi%20Fitness%20Arena%20Gonda!%20I%20would%20like%20to%20know%20about%20gym%20membership%20plans%20and%20timings." target="_blank" rel="noopener noreferrer" class="contact-card whatsapp-card">
+          <span class="contact-icon">&#128172;</span>
+          <h3>WhatsApp Chat</h3>
+          <p>+91 63921 61422</p>
+          <span class="contact-cta">Chat Instantly &rarr;</span>
+        </a>
+
+        <a href="tel:+916392161422" class="contact-card">
+          <span class="contact-icon">&#128222;</span>
+          <h3>Direct Call</h3>
+          <p>063921 61422</p>
+          <span class="contact-cta">Call Front Desk &rarr;</span>
+        </a>
+
+        <a href="https://maps.app.goo.gl/JE2sNoYt8xJPpJSa8" target="_blank" rel="noopener noreferrer" class="contact-card">
+          <span class="contact-icon">&#128205;</span>
+          <h3>Google Maps Location</h3>
+          <p>Forvish Ganj, Pant Nagar, Gonda 271001</p>
+          <span class="contact-cta">Get Directions &rarr;</span>
+        </a>
+
+        <a href="https://www.instagram.com/explore/search/keyword/?q=Fitness%20Arena%20Gonda" target="_blank" rel="noopener noreferrer" class="contact-card">
+          <span class="contact-icon">&#128248;</span>
+          <h3>Instagram Community</h3>
+          <p>@fitnessarena &bull; Gonda</p>
+          <span class="contact-cta">View Updates &rarr;</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <a href="#home" class="brand">
+          <span class="brand-mark">FA</span>
+          <span class="brand-text">FITNESS <span class="accent">ARENA</span></span>
+        </a>
+        <p class="footer-addr">Forvish Ganj, Pant Nagar, Gonda, Uttar Pradesh 271001</p>
+      </div>
+      <div class="footer-meta">
+        <p>Mon–Sat: 5:00 AM – 11:00 AM &amp; 4:00 PM – 10:00 PM &bull; Sun: Closed</p>
+        <p class="copyright">&copy; 2026 Fitness Arena Gonda. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/916392161422?text=Hi%20Fitness%20Arena%20Gonda!%20I%20want%20to%20enquire%20about%20joining%20the%20gym." target="_blank" rel="noopener noreferrer" class="floating-wa" aria-label="Chat on WhatsApp">
+    <span class="wa-icon">&#128172;</span>
+    <span class="wa-text">WhatsApp Us</span>
+  </a>
+
+  <script src="main.js"></script>
+</body>
+</html>
